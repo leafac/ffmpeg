@@ -49,7 +49,7 @@ It’s very similar to `@leafac/ffmpeg`, but only supports older versions of FFm
   - https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-winarm64-gpl-9.1.zip
   - https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-linux64-gpl-9.1.tar.xz
   - https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-linuxarm64-gpl-9.1.tar.xz
-- https://osxexperts.net/
-  - https://www.osxexperts.net/ffmpeg91arm.zip
 - https://evermeet.cx/ffmpeg/
   - https://evermeet.cx/ffmpeg/ffmpeg-9.1.7z
+- https://osxexperts.net/
+  - https://www.osxexperts.net/ffmpeg91arm.zip
