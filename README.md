@@ -1,17 +1,17 @@
-# Radically Straightforward · FFmpeg
+# `@leafac/ffmpeg`
 
-**🎞️ Install [FFmpeg](https://ffmpeg.org/) as an npm package**
+**🎞️ Install FFmpeg as an npm package**
 
 ## Installation
 
 ```console
-$ npm install @radically-straightforward/ffmpeg
+$ npm install @leafac/ffmpeg
 ```
 
 > **Note:** For quick-and-easy testing you may run FFmpeg from the command line with `npx` instead of installing it explicitly:
 >
 > ```console
-> $ npx @radically-straightforward/ffmpeg
+> $ npx @leafac/ffmpeg
 > ```
 
 > **Note:** By default the latest version of FFmpeg is installed. You may specify a version in `package.json` with a `ffmpeg` property, for example:
@@ -38,11 +38,9 @@ $ npx ffmpeg
 
 ## Related Work
 
-### [`ffmpeg-static`](https://www.npmjs.com/package/ffmpeg-static)
+**[`ffmpeg-static`](https://www.npmjs.com/package/ffmpeg-static)**
 
-Only supports specific versions of FFmpeg and requires an update to the package itself when a new version of FFmpeg is released. At the time of this writing (2025-06-09) the latest supported version is FFmpeg 6.0 from 2023-02-28.
-
-`@radically-straightforward/ffmpeg`, on the other hand, supports new versions of FFmpeg as soon as they’re released.
+It’s very similar to `@leafac/ffmpeg`, but only supports older versions of FFmpeg.
 
 ## Sources
 
