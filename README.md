@@ -20,7 +20,7 @@ $ npm install @leafac/ffmpeg
 >
 > ```json
 > {
->   "ffmpeg": "7.1.1"
+>   "ffmpeg": "9.1.7"
 > }
 > ```
 
