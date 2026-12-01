@@ -36,7 +36,7 @@ if (process.argv[2] === "postinstall") {
     ),
     (
       await fetch(
-        `https://github.com/leafac/ffmpeg/releases/download/v${version}/ffmpeg--${process.platform}--${process.arch}--v${version}.${process.platform === "win32" ? "zip" : "tar.gz"}`,
+        `https://github.com/leafac/ffmpeg/releases/download/ffmpeg--v${version}/ffmpeg--${process.platform}--${process.arch}--v${version}.${process.platform === "win32" ? "zip" : "tar.gz"}`,
       )
     ).body,
   );
