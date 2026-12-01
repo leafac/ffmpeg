@@ -26,7 +26,6 @@ if (process.argv[2] === "postinstall") {
       )
     ).json())
   ).ffmpeg;
-
   const downloadDirectory = await fs.mkdtemp(
     path.join(os.tmpdir(), "leafac--ffmpeg--"),
   );
