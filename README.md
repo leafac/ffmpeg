@@ -33,7 +33,7 @@ $ npx ffmpeg
 > **Note:** If the command above doesn’t work, which may happen in particular on Windows, use the path to the binary instead of `npx`:
 >
 > ```console
-> > .\node_modules\.bin\ffmpeg
+> > .\node_modules\.bin\ffmpeg.exe
 > ```
 
 ## Related Work
