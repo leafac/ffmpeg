@@ -22,13 +22,13 @@ if (process.argv[2] === "postinstall") {
     version = (
       await (
         await fetch(
-          "https://github.com/radically-straightforward/radically-straightforward/raw/refs/heads/main/ffmpeg/package.json",
+          "https://github.com/leafac/ffmpeg/raw/refs/heads/main/package.json",
         )
       ).json()
     ).ffmpeg;
 
   const downloadDirectory = await fs.mkdtemp(
-    path.join(os.tmpdir(), "radically-straightforward--ffmpeg--"),
+    path.join(os.tmpdir(), "leafac--ffmpeg--"),
   );
   await fs.writeFile(
     path.join(
@@ -37,7 +37,7 @@ if (process.argv[2] === "postinstall") {
     ),
     (
       await fetch(
-        `https://github.com/radically-straightforward/radically-straightforward/releases/download/ffmpeg-binaries--v${version}/ffmpeg--${process.platform}--${process.arch}--v${version}.${process.platform === "win32" ? "zip" : "tar.gz"}`,
+        `https://github.com/leafac/ffmpeg/releases/download/ffmpeg-binaries--v${version}/ffmpeg--${process.platform}--${process.arch}--v${version}.${process.platform === "win32" ? "zip" : "tar.gz"}`,
       )
     ).body,
   );
