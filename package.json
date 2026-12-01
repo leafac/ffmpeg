@@ -1,6 +1,6 @@
 {
   "name": "@leafac/ffmpeg",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "🎞️ Install FFmpeg as an npm package",
   "keywords": [
     "ffmpeg",
