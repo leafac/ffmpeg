@@ -9,23 +9,23 @@ const installationDirectory = import.meta.dirname.split(
 )[0];
 
 if (process.argv[2] === "postinstall") {
-  let version;
-  try {
-    version = JSON.parse(
-      await fs.readFile(
-        path.join(installationDirectory, "package.json"),
-        "utf-8",
-      ),
-    ).ffmpeg;
-  } catch {}
-  if (version === undefined)
-    version = (
-      await (
-        await fetch(
-          "https://github.com/leafac/ffmpeg/raw/refs/heads/main/package.json",
-        )
-      ).json()
-    ).ffmpeg;
+  const version = (
+    (await (async () => {
+      try {
+        return JSON.parse(
+          await fs.readFile(
+            path.join(installationDirectory, "package.json"),
+            "utf-8",
+          ),
+        );
+      } catch {}
+    })()) ??
+    (await (
+      await fetch(
+        "https://github.com/leafac/ffmpeg/raw/refs/heads/main/package.json",
+      )
+    ).json())
+  ).ffmpeg;
 
   const downloadDirectory = await fs.mkdtemp(
     path.join(os.tmpdir(), "leafac--ffmpeg--"),
