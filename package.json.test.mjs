@@ -13,7 +13,7 @@ test(async () => {
     ).stdout.startsWith("ffmpeg"),
   );
   await util.promisify(childProcess.execFile)("node", [
-    "scripts.mjs",
+    "package.json.scripts.mjs",
     "preuninstall",
   ]);
   await assert.rejects(async () => {
@@ -22,7 +22,7 @@ test(async () => {
     ]);
   });
   await util.promisify(childProcess.execFile)("node", [
-    "scripts.mjs",
+    "package.json.scripts.mjs",
     "postinstall",
   ]);
   assert(

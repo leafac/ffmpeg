@@ -22,9 +22,9 @@
   },
   "bin": "ffmpeg",
   "scripts": {
-    "postinstall": "node ./scripts.mjs postinstall",
-    "preuninstall": "node ./scripts.mjs preuninstall",
-    "test": "node --test ./scripts.test.mjs && prettier --check ./README.md ./CHANGELOG.md ./package.json ./scripts.mjs ./scripts.test.mjs"
+    "postinstall": "node ./package.json.scripts.mjs postinstall",
+    "preuninstall": "node ./package.json.scripts.mjs preuninstall",
+    "test": "node --test ./package.json.scripts.test.mjs && prettier --check ./README.md ./CHANGELOG.md ./package.json ./package.json.scripts.mjs ./package.json.scripts.test.mjs"
   },
   "devDependencies": {
     "prettier": "^3.10.1"
