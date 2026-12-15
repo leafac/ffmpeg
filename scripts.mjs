@@ -9,7 +9,7 @@ const installationDirectory = import.meta.dirname.split(
 )[0];
 
 if (process.argv[2] === "postinstall") {
-  const version = (
+  const version =
     (await (async () => {
       try {
         return JSON.parse(
@@ -17,15 +17,21 @@ if (process.argv[2] === "postinstall") {
             path.join(installationDirectory, "package.json"),
             "utf-8",
           ),
-        );
+        ).ffmpeg;
       } catch {}
     })()) ??
-    (await (
-      await fetch(
-        "https://github.com/leafac/ffmpeg/raw/refs/heads/main/package.json",
-      )
-    ).json())
-  ).ffmpeg;
+    (await (async () => {
+      try {
+        return (
+          await (
+            await fetch(
+              "https://github.com/leafac/ffmpeg/raw/refs/heads/main/package.json",
+            )
+          ).json()
+        ).ffmpeg;
+      } catch {}
+    })()) ??
+    "9.1.7";
   const downloadDirectory = await fs.mkdtemp(
     path.join(os.tmpdir(), "leafac--ffmpeg--"),
   );
