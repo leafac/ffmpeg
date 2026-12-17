@@ -20,7 +20,6 @@
   "publishConfig": {
     "access": "public"
   },
-  "bin": "ffmpeg",
   "scripts": {
     "postinstall": "node ./package.json.scripts.mjs postinstall",
     "preuninstall": "node ./package.json.scripts.mjs preuninstall",
